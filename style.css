@@ -1,0 +1,42 @@
+
+/* ===== 作者发歌面板（贴合「作品原声」播放条） ===== */
+.ap{margin:14px 0 4px;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,#fff,#fdf3f8 60%,#f2f7ff);
+    box-shadow:0 6px 22px rgba(200,170,220,.22);border:1px solid rgba(255,255,255,.7)}
+.apHead{display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;user-select:none}
+.apHead .disc.sm{width:42px;height:42px;font-size:18px;flex:0 0 42px;display:grid;place-items:center;border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,#6d6d78,#2c2c33);color:#ffd66b;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.apHead .disc.sm{animation:spin 8s linear infinite}
+.apHead:hover .disc.sm{animation-duration:3s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.apTx{flex:1;display:flex;flex-direction:column;line-height:1.35}
+.apTx b{font-size:15px;color:#2b2b33}
+.apTx em{font-size:11px;color:#a5a5b0;font-style:normal}
+.apArrow{color:#c08fd0;font-size:13px;transition:.25s}
+.ap.on .apArrow{transform:rotate(180deg)}
+.apBody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.ap.on .apBody{grid-template-rows:1fr}
+.apBody>*{overflow:hidden}
+.apBody{padding:0 16px}
+.ap.on .apBody{padding:0 16px 16px}
+.apRow{margin-top:12px}
+.apRow>label{display:block;font-size:11px;color:#b07fc9;letter-spacing:1px;margin-bottom:6px}
+.apRow input[type=text],.apRow input:not([type=file]):not(type){width:100%;box-sizing:border-box}
+.apRow input#mn,.apRow input#mu{width:100%;box-sizing:border-box;padding:9px 11px;border:1px solid #f0e2f0;border-radius:10px;
+    background:#fff;font-size:13px;color:#333;outline:none}
+.apRow input:focus{border-color:#d79ee0}
+.apUp{display:flex;flex-direction:column;gap:7px}
+.apUp button{padding:9px;border:1px dashed #d7a8e0;border-radius:10px;background:#fdf6ff;color:#b06ec9;
+    font-size:12.5px;cursor:pointer;transition:.2s}
+.apUp button:hover{background:#f7e9ff}
+.apTip{display:block;margin-top:6px;font-size:10.5px;color:#a5a5b0;line-height:1.5}
+.apTip.ok{color:#5cba8a}
+.apTpl{display:flex;gap:6px;flex-wrap:wrap}
+.apTpl button{padding:6px 10px;border:1px solid #eee;border-radius:20px;background:#fff;font-size:11px;color:#888;cursor:pointer}
+.apTpl button:hover{border-color:#d79ee0;color:#b06ec9}
+.apBtns{display:flex;gap:8px;margin-top:14px}
+.apOk{flex:1;padding:10px;border:0;border-radius:12px;background:linear-gradient(90deg,#ff9ecd,#c3a2ff);color:#fff;font-size:13px;cursor:pointer;box-shadow:0 3px 10px rgba(200,160,230,.35)}
+.apNo{padding:10px 14px;border:1px solid #eee;border-radius:12px;background:#fff;color:#999;font-size:12px;cursor:pointer}
+.lock{margin:14px 0;padding:18px 14px;border-radius:16px;background:#faf9fb;border:1px dashed #e6e6ec;text-align:center;color:#a5a5b0}
+.lockIc{font-size:22px;color:#cfc5d8;margin-bottom:6px}
+.lock b{display:block;font-size:12.5px;color:#8e8e9a;font-weight:600}
+.lock span{font-size:10.5px}
