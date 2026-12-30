@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title id="pageTitle">梁未安 · 网页版</title>
+<meta name="description" content="梁未安 · 今天也要亮亮的">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="petals"></div>
+
+<!-- 顶栏 -->
+<header class="top">
+  <button class="back" onclick="history.back()">‹</button>
+  <b id="topTitle">梁未安 · 网页版</b>
+  <span class="topRight">
+    <span class="pill" id="pillText">网页内体验</span>
+    <span id="authSlot"></span>
+  </span>
+</header>
+
+<!-- 主页 -->
+<section class="page on" id="pg-home">
+  <div class="hero">
+    <div class="heroName" id="heroName">梁未安 ✡</div>
+    <div class="sign" id="heroSign">你✿我 · 今天也要亮亮的</div>
+    <div class="rainbow"></div>
+  </div>
+  <div class="tabs" id="tabs"></div>
+  <div id="homeList"></div>
+  <h4 class="sub" id="noteTitle">作者随手写</h4>
+  <div id="noteList"></div>
+  <div class="stats">
+    <div><em id="stPV">0</em><span id="lbPV">总浏览</span></div>
+    <div><em id="stUV">0</em><span id="lbUV">今日到访</span></div>
+    <div><em id="stLike">0</em><span id="lbLike">赞藏</span></div>
+    <div><em id="stMsg">0</em><span id="lbMsg">留言</span></div>
+  </div>
+</section>
+
+<!-- 九宫格 -->
+<section class="page" id="pg-grid">
+  <h2 class="gt" id="gridTitle">梁未安</h2>
+  <div class="grid" id="gridBox"></div>
+  <div class="cellEdit" id="cellEdit" style="display:none">
+    <h4 id="ceTitle">编辑格子</h4>
+    <div class="apRow"><label>图标</label><input id="ceIcon" maxlength="2" placeholder="一个 emoji，如 ☀ ✿ ♪"></div>
+    <div class="apRow"><label>文字</label><input id="ceText" maxlength="4" placeholder="格子上的字，如 晴"></div>
+    <div class="apRow"><label>图片</label><div class="apUp"><button id="ceUp">⇧ 选照片</button><input id="ceImg" placeholder="或粘贴图片直链"></div><input type="file" id="cef" accept="image/*" hidden><em class="apTip" id="ceTip"></em></div>
+    <div class="apBtns"><button class="apPub" onclick="saveCell()">保存这一格</button><button class="apCancel" onclick="delCellImg()">恢复图标</button><button class="apCancel" onclick="closeCell()">取消</button></div>
+  </div>
+</section>
+
+<!-- 作品列表 -->
+<section class="page" id="pg-list">
+  <h2 class="gt" id="listTitle">作品</h2>
+  <div class="filters" id="filters">
+    <b data-f="all" class="on">总览</b><b data-f="text">文字</b><b data-f="image">图文</b><b data-f="voice">声音</b>
+  </div>
+  <div id="listBox"></div>
+</section>
+
+<!-- 详情 -->
+<section class="page" id="pg-detail">
+  <div id="detailBox"></div>
+</section>
+
+<!-- 音乐 -->
+<section class="page" id="pg-music">
+  <div class="musicHead"><h2 class="gt" id="musicTitle">梁未安</h2><span class="musicSub" id="musicCount">作品原声 0</span></div>
+  <div id="musicBox"></div>
+  <div class="authorOnly" id="musicAuthor"></div>
+</section>
+
+<!-- 收藏 -->
+<section class="page" id="pg-fav">
+  <h2 class="gt" id="favTitle">我的</h2>
+  <div id="favBox"></div>
+</section>
+
+<!-- 发布（作者） -->
+<section class="page" id="pg-post">
+  <h2 class="gt" id="postTitle">作者更新</h2>
+  <div id="postBox"></div>
+</section>
+
+<!-- 留言 -->
+<section class="page" id="pg-msg">
+  <h2 class="gt" id="msgTitle">留言墙</h2>
+  <div id="msgBox"></div>
+</section>
+
+<!-- 底部导航 -->
+<nav class="dock">
+  <b data-go="home" class="on">⌂<small id="dkHome">主页</small></b>
+  <b data-go="grid">▦<small id="dkGrid">页面</small></b>
+  <b data-go="music">♫<small id="dkMusic">原声</small></b>
+  <b data-go="post">✎<small id="dkPost">作者</small></b>
+  <b data-go="msg">✉<small id="dkMsg">留言</small></b>
+</nav>
+
+<script src="js/store.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
