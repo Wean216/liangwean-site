@@ -5,20 +5,20 @@ function save(){localStorage.setItem(K,JSON.stringify(d));}
 function boot(){
 document.body.style.fontSize=d.set.font+'px';
 document.body.className=d.set.theme=='dark'?'dark':'';
-var nav=document.querySelectorAll('.nav b');
+var nav=document.querySelectorAll('.dock b');
 for(var i=0;i<nav.length;i++){nav[i].onclick=function(){
-var t=this.dataset.go;if(!t){var s=(this.innerText||this.textContent||'');if(s.indexOf('页面')>=0)t='list';else if(s.indexOf('原声')>=0)t='music';else if(s.indexOf('作者')>=0)t='post';else if(s.indexOf('留言')>=0)t='msg';else if(s.indexOf('主页')>=0)t='home';}
-
-  var ns=document.querySelectorAll('.nav b');
-  for(var j=0;j<ns.length;j++)ns[j].classList.remove('active');
-  this.classList.add('active');
+  var t=this.dataset.go;
+  var ns=document.querySelectorAll('.dock b');
+  for(var j=0;j<ns.length;j++)ns[j].classList.remove('on');
+  this.classList.add('on');
   var ps=document.querySelectorAll('.page');
   for(var j=0;j<ps.length;j++)ps[j].style.display='none';
   var pg=document.querySelector('#page-'+t);
   if(pg)pg.style.display='block';
-  if(t==='list')list();
-  if(t==='msg')form();
+  if(t==='grid'&&typeof list==='function')list();
+  if(t==='msg'&&typeof form==='function')form();
 }}
+
 
 
 function list(){
