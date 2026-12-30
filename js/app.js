@@ -9,7 +9,7 @@ var nav=document.querySelectorAll('..dock b');
 for(var i=0;i<nav.length;i++){nav[i].onclick=function(){
 for(var j=0;j<nav.length;j++)nav[j].classList.remove('active');
 this.classList.add('active');
-var t=this.dataset.target;
+var t=this.dataset..go;
 var ps=document.querySelectorAll('.page');
 for(var j=0;j<ps.length;j++)ps[j].style.display='none';
 var pg=document.querySelector('#page-'+t);
