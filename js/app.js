@@ -7,17 +7,16 @@ document.body.style.fontSize=d.set.font+'px';
 document.body.className=d.set.theme=='dark'?'dark':'';
 var nav=document.querySelectorAll('..dock b');
 for(var i=0;i<nav.length;i++){nav[i].onclick=function(){
-for(var j=0;j<nav.length;j++)nav[j].classList.remove('active');
-this.classList.add('active');
-var t=this.dataset..go;
-var ps=document.querySelectorAll('.page');
-for(var j=0;j<ps.length;j++)ps[j].style.display='none';
-var pg=document.querySelector('#page-'+t);
-if(pg)pg.style.display='block';
-if(t=='list')list();
-};}
-list();form();
-}
+  for(var j=0;j<nav.length;j++)nav[j].classList.remove('active');
+  this.classList.add('active');
+  var t=this.dataset.go;
+  var ps=document.querySelectorAll('.page');
+  for(var j=0;j<ps.length;j++)ps[j].style.display='none';
+  var pg=document.querySelector('#page-'+t);
+  if(pg)pg.style.display='block';
+  list();form();
+}}
+
 function list(){
 var b=document.querySelector('#noteList');
 if(!b)return;
