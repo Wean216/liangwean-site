@@ -5,7 +5,7 @@ function save(){localStorage.setItem(K,JSON.stringify(d));}
 function boot(){
 document.body.style.fontSize=d.set.font+'px';
 document.body.className=d.set.theme=='dark'?'dark':'';
-var nav=document.querySelectorAll('.nav-item');
+var nav=document.querySelectorAll('..dock b');
 for(var i=0;i<nav.length;i++){nav[i].onclick=function(){
 for(var j=0;j<nav.length;j++)nav[j].classList.remove('active');
 this.classList.add('active');
