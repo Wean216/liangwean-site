@@ -30,7 +30,7 @@ if(!b)return;
 if(!d.notes.length){b.innerHTML='<p>还没有记录</p>';return;}
 var h='';
 for(var i=0;i<d.notes.length;i++){
-h+='<div class="note-card"><div class="note-time">'+d.notes[i].time+'</div>
+h+='<div class="note-card"><div class="note-time">'+d.notes[i].time+'</div><div class="note-ti">'+(d.notes[i].title||'')+'</div><div class="note-tx">'+(d.notes[i].text||'')+'</div></div>';
 }
 }
 boot();
